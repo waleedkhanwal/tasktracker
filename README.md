@@ -66,3 +66,4 @@ Each task contains:
 
 The JSON file is created/updated automatically in the current working directory (the folder from which you run the command).
 Do not delete or manually corrupt `tasks.json` while the application is running.
+Project URL: https://roadmap.sh/projects/task-tracker
